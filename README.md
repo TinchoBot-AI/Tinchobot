@@ -1,56 +1,80 @@
-# TinchoBot
+<p align="center"><img src="assets/logo.svg" alt="TinchoBot" width="300"></p>
 
-**Del mensaje al trabajo terminado.**
+# TinchoBot V2
 
-TinchoBot es un asistente de operaciones con IA que conecta conversaciones, proyectos y herramientas para registrar pedidos, ejecutarlos dentro de permisos definidos, verificar resultados y seguir cada tarea hasta su cierre funcional.
+**Tu empresa en contexto. Tu equipo de IA, trabajando.**
 
-🌐 [tinchobot.com](https://tinchobot.com)
+Acercamos la inteligencia artificial al trabajo diario de las pymes, especialmente a los equipos que tienen poca experiencia técnica, tiempo limitado y presupuestos ajustados.
 
-## Estado del proyecto
+Con TinchoBot podés conversar, conectar información de tu empresa, preparar pedidos y seguir el trabajo desde una misma consola. Empezamos por un proceso concreto, con implementación acompañada, permisos claros y revisión humana.
 
-**Open source en preparación.** Este repositorio es por ahora el punto público de presentación y documentación. Todavía no contiene una distribución instalable del motor ni una versión pública lista para producción. La licencia y el alcance de la primera publicación se definirán antes de liberar el código; un repositorio público no implica una licencia de uso del software.
+[Conocé el producto](https://tinchobot.com) · [Coordinar una demo](mailto:martin@thxu.eu?subject=TinchoBot%20para%20mi%20empresa) · [LinkedIn](https://www.linkedin.com/company/tinchobot/) · [Compartir un caso de uso](https://github.com/mescu74/Tinchobot/issues/new?template=caso-de-uso.md)
 
-## Qué hace en su desarrollo actual
+> **Este repositorio contiene la presentación y documentación pública de V2. El código de la aplicación todavía no está publicado.** La apertura open source está en preparación: aún no hay distribución instalable, descarga del motor ni licencia de software anunciada. [Estado y límites](docs/ESTADO.md).
 
-- **Desarrollo:** recibe pedidos por proyecto, conserva contexto y evidencias, organiza tareas y ramas, ejecuta pruebas y verifica despliegues autorizados.
-- **Infraestructura:** recopila inventario y estado de servicios, registra incidencias y permite recuperación dentro de las autorizaciones configuradas.
-- **Administración:** organiza documentos, prepara reportes y mantiene seguimientos; los reportes no sustituyen una validación contable.
-- **Marketing:** coordina contenido, campañas y seguimiento de prospectos mediante las integraciones disponibles.
-- **Calendarios y reuniones:** relaciona eventos y notas con proyectos para detectar acciones y seguimientos.
+![Equipo IA de TinchoBot V2, con datos de demostración](assets/v2-equipo-desktop.jpg)
 
-Las capacidades están en evolución; la primera versión pública puede incluir sólo una parte de ellas. No existe una garantía de autonomía completa ni de compatibilidad con todas las cuentas o servicios.
+*Captura real de V2 con datos de demostración. Las pantallas muestran el producto en desarrollo; este repositorio no permite instalarlo todavía.*
 
-## Cómo trabaja
+## ¿Para qué sirve?
 
-1. Recibe un pedido, mensaje o evento y registra su origen.
-2. Lo vincula con el proyecto y su contexto autorizado.
-3. Analiza el alcance, solicita información si hace falta y organiza la cola.
-4. Ejecuta las acciones permitidas con separación por tarea y ambiente.
-5. Verifica pruebas, estado y versión antes de informar una entrega.
-6. Da seguimiento a la validación funcional del responsable.
+| Necesidad de tu equipo | Cómo ayuda TinchoBot V2 |
+| --- | --- |
+| Encontrar información de la empresa | Consultas con contexto por proyecto y fuentes que podés revisar. |
+| Convertir una idea en trabajo concreto | Preparación del pedido, alcance, criterios de revisión y seguimiento. |
+| Ordenar documentos y resultados | Información autorizada, informes y entregas dentro de un mismo contexto. |
+| Dar seguimiento a lo conversado en una reunión | Preparación, actas, transcripción y propuestas de tareas para revisar. |
+| Trabajar desde distintos equipos | Consola web y acceso móvil; disponibilidad de apps según plataforma. |
+| Administrar dispositivos | Inventario, vinculación temporal y permisos; conectores físicos en desarrollo. |
 
-**Un despliegue o un mensaje enviado no cierran una tarea.** El cierre requiere cubrir el alcance y obtener la validación correspondiente.
+La disponibilidad depende de la instalación, las conexiones y los permisos configurados. No todos los pedidos habilitan ejecución automática. [Matriz de funcionalidades y límites](docs/FUNCIONALIDADES.md).
 
-## Control y trazabilidad
+## Un primer proceso, paso a paso
 
-Permisos por proyecto y ambiente, aprobación de acciones sensibles, conservación de evidencia y registro de bloqueos. Las integraciones y el contenido recibido aportan información; no conceden permisos por sí mismos.
+1. Elegí un problema concreto y una persona responsable.
+2. Prepará el proyecto, su información y los permisos necesarios.
+3. Configurá el modelo de IA: local con Ollama o una API propia compatible.
+4. Empezá con una consulta y un pedido pequeño con criterios claros.
+5. Revisá las fuentes, el resultado y la evidencia antes de darlo por terminado.
 
-## Integraciones en desarrollo
+La consola incluye **Primeros pasos** y un manual integrado. [Guía pública para empezar](docs/PRIMEROS_PASOS.md).
 
-WhatsApp, Gmail, Google Drive, Google Calendar, GitHub y Coolify, entre otras. Disponibilidad sujeta a configuración y permisos. No implica alianza ni certificación oficial de sus proveedores.
+## Reuniones y dispositivos
 
-## Camino hacia la primera versión pública
+### Tus reuniones, conectadas al trabajo
 
-- Separar el núcleo reutilizable de configuraciones específicas.
-- Externalizar credenciales y preparar ejemplos sin datos privados.
-- Documentar instalación, permisos, conectores y límites.
-- Definir licencia y política de contribución.
-- Publicar una primera versión con pruebas y documentación reproducibles.
+Prepará la participación de Tincho con alcance y consentimiento. Los modos **Acta**, **Copiloto** y **Delegado** tienen distintos límites de participación y voz. La integración contempla Google Meet, Microsoft Teams y Zoom; el alcance de las pruebas reales y de la voz sigue siendo específico de cada plataforma e instalación.
 
-No se anuncian fechas de disponibilidad todavía.
+![Preparación de una reunión en V2, con un borrador de demostración](assets/v2-reuniones-desktop.jpg)
 
-## Participar
+*Borrador de demostración; no representa una reunión real completada. Las propuestas de tareas requieren revisión y no disparan acciones operativas automáticamente.*
 
-Podés usar [Issues](https://github.com/mescu74/Tinchobot/issues) para compartir casos de uso, sugerencias y preguntas. No publiques credenciales, información de clientes ni datos personales en un issue.
+[Reuniones: funcionamiento y estado](docs/FUNCIONALIDADES.md#reuniones) · [Ver en la web](https://tinchobot.com/reuniones)
 
-Creado por [Martín Escudero](https://github.com/mescu74).
+### Dispositivos y wearables
+
+El núcleo permite registrar equipos personales o compartidos, vincularlos mediante QR o enlace temporal y administrar su acceso. Los adaptadores físicos para ESP32, gafas y Bluetooth, así como la conversación o captura de audio/cámara desde esos equipos, siguen en desarrollo.
+
+![Inventario de dispositivos de demostración en V2](assets/v2-dispositivos-desktop.jpg)
+
+*Los tipos de equipo identifican dispositivos previstos; no acreditan compatibilidad física ni integración oficial con fabricantes.*
+
+[Dispositivos: alcance actual](docs/FUNCIONALIDADES.md#dispositivos-y-wearables) · [Ver en la web](https://tinchobot.com/dispositivos)
+
+## Una apuesta por el open source
+
+La dirección del proyecto es abrir TinchoBot y construir una comunidad alrededor de su uso y mejora. La propuesta de sostenibilidad está en la **implementación, la formación y el soporte**.
+
+La publicación del código se preparará con una licencia explícita, revisión de dependencias, ejemplos sin datos privados y documentación reproducible. No anunciamos una fecha ni una descarga instalable antes de completar esos pasos. [Roadmap público](docs/ROADMAP.md).
+
+## Explorar y participar
+
+- [Estado de V2 y de la publicación](docs/ESTADO.md)
+- [Funcionalidades, conexiones y plataformas](docs/FUNCIONALIDADES.md)
+- [Primeros pasos para una pyme](docs/PRIMEROS_PASOS.md)
+- [Arquitectura conceptual y control](docs/ARQUITECTURA.md)
+- [Galería de capturas actuales](docs/CAPTURAS.md)
+- [Preguntas frecuentes](docs/PREGUNTAS_FRECUENTES.md)
+- [Cómo participar ahora](CONTRIBUTING.md)
+
+Creado por [Martín Escudero](https://github.com/mescu74). Estado documental: 25 de diciembre de 2026.
