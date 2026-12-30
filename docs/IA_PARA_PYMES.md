@@ -1,10 +1,12 @@
 # IA para pymes en tres ejercicios
 
-[Descargar las tres fichas en PDF](https://github.com/TinchoBot-AI/Tinchobot/raw/main/docs/ia-para-pymes.pdf) · [Ver TinchoBot en acción](https://tinchobot.com/?utm_source=github&utm_medium=referral&utm_campaign=primera_tarea#videos) · [Ver la serie en YouTube](https://www.youtube.com/playlist?list=PLKKRnPqLs7yQ)
+[Practicar en la web](https://tinchobot.com/ia-para-pymes?utm_source=github&utm_medium=referral&utm_campaign=primera_tarea) · [Descargar las tres fichas en PDF](https://github.com/TinchoBot-AI/Tinchobot/raw/main/docs/ia-para-pymes.pdf) · [Ver TinchoBot en acción](https://tinchobot.com/?utm_source=github&utm_medium=referral&utm_campaign=primera_tarea#videos) · [Ver la serie en YouTube](https://www.youtube.com/playlist?list=PLKKRnPqLs7yQ)
 
 Empezá por una tarea que hacés seguido. Copiá un bloque completo en un chat de IA autorizado o resolvelo con tu equipo en papel. Abrí el resultado al final y compará. **Todos los datos son ficticios.** Podés hacer la prueba sin una cuenta de TinchoBot. No pegues información de clientes ni archivos internos.
 
 ## Ventas
+
+[Copiá el ejemplo de ventas desde la web](https://tinchobot.com/ia-para-pymes?utm_source=github&utm_medium=referral&utm_campaign=primera_tarea#ventas)
 
 **¿Qué presupuestos siguen abiertos?** Identificá las ventas pendientes y el próximo paso para cada cliente.
 
@@ -31,6 +33,8 @@ Deben quedar solo P14 y P16. P15 ya se cerró y el 9 de abril corresponde única
 [Cómo definir un pedido · 52 s](https://www.youtube.com/watch?v=sxONtLX28T4)
 
 ## Reuniones
+
+[Copiá el ejemplo de reuniones desde la web](https://tinchobot.com/ia-para-pymes?utm_source=github&utm_medium=referral&utm_campaign=primera_tarea#reuniones)
 
 **¿Quién hace qué después de la reunión?** Convertí un acta en una lista de tareas y detectá qué falta acordar.
 
@@ -59,6 +63,8 @@ El 6 de mayo es la fecha de la reunión. Solo la revisión de stock tiene fecha 
 
 ## Compras
 
+[Copiá el ejemplo de compras desde la web](https://tinchobot.com/ia-para-pymes?utm_source=github&utm_medium=referral&utm_campaign=primera_tarea#compras)
+
 **¿Qué precio falta confirmar?** Encontrá diferencias entre dos listas antes de preparar una cotización.
 
 ```text
@@ -82,6 +88,10 @@ La diferencia de 3 € es de la caja grande. Que dos cifras coincidan tampoco ga
 </details>
 
 [Cómo revisa un pedido el equipo de IA · 52 s](https://www.youtube.com/watch?v=nraoVyFgb_A)
+
+### Taller para equipos
+
+[Descargá la ficha de una página](https://github.com/TinchoBot-AI/Tinchobot/raw/main/docs/taller-ia-para-pymes.pdf) para trabajar este caso en 25 minutos. Una persona compara las dos tarifas a mano y otra revisa lo que propone la IA. Al final, acuerden quién debería confirmar la lista vigente y cuánto tiempo les llevó verificar la respuesta.
 
 ## ¿Te conviene repetir la prueba?
 

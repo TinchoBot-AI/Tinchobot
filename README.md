@@ -14,7 +14,7 @@ Con TinchoBot podés conversar, conectar información de tu empresa, preparar pe
 
 ## Probá una tarea de tu pyme
 
-**[Abrí los tres ejercicios](docs/IA_PARA_PYMES.md)** · [Descargá la guía en PDF](https://github.com/TinchoBot-AI/Tinchobot/raw/main/docs/ia-para-pymes.pdf) · [Mirá las demos de 52 segundos](https://tinchobot.com/?utm_source=github&utm_medium=referral&utm_campaign=primera_tarea#videos)
+**[Probá los tres ejercicios en la web](https://tinchobot.com/ia-para-pymes?utm_source=github&utm_medium=referral&utm_campaign=primera_tarea)** · [Descargá la guía en PDF](https://github.com/TinchoBot-AI/Tinchobot/raw/main/docs/ia-para-pymes.pdf) · [Mirá las demos de 52 segundos](https://tinchobot.com/?utm_source=github&utm_medium=referral&utm_campaign=primera_tarea#videos)
 
 Podés empezar sin instalar TinchoBot. Usá los datos ficticios en un chat de IA que ya tengas o resolvé el caso a mano y compará el resultado.
 
@@ -23,6 +23,8 @@ Podés empezar sin instalar TinchoBot. Usá los datos ficticios en un chat de IA
 | Saber qué presupuestos siguen abiertos | [Ventas](docs/IA_PARA_PYMES.md#ventas) |
 | Recuperar las tareas y fechas de una reunión | [Reuniones](docs/IA_PARA_PYMES.md#reuniones) |
 | Detectar precios que no coinciden antes de cotizar | [Compras](docs/IA_PARA_PYMES.md#compras) |
+
+**¿Coordinás una capacitación?** [Descargá la ficha del taller de 25 minutos](https://github.com/TinchoBot-AI/Tinchobot/raw/main/docs/taller-ia-para-pymes.pdf). Compará dos listas de precios con tu equipo y decidí qué habría que verificar antes de enviar un presupuesto. Incluye datos ficticios, una consigna y un QR para practicar.
 
 ¿Tenés iPhone? [Explorá la demo de TinchoBot en la App Store](https://apps.apple.com/us/app/tinchobot/id6840972791). Usa datos ficticios y simula el recorrido sin registro. Para trabajar con datos reales necesitás una cuenta y un servidor V2 configurado.
 
@@ -93,4 +95,4 @@ La publicación del código se preparará con una licencia explícita, revisión
 - [Preguntas frecuentes](docs/PREGUNTAS_FRECUENTES.md)
 - [Cómo participar ahora](CONTRIBUTING.md)
 
-Creado por [Martín Escudero](https://github.com/mescu74). Recursos actualizados el 30 de diciembre de 2026.
+Creado por [Martín Escudero](https://github.com/mescu74). Recursos actualizados el 31 de diciembre de 2026.
