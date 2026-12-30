@@ -1,6 +1,6 @@
 # IA para pymes en tres ejercicios
 
-[Descargar las tres fichas en PDF](https://github.com/TinchoBot-AI/Tinchobot/raw/main/docs/ia-para-pymes.pdf) · [Ver TinchoBot en acción](https://tinchobot.com/?utm_source=github&utm_medium=referral&utm_campaign=primera_tarea#videos)
+[Descargar las tres fichas en PDF](https://github.com/TinchoBot-AI/Tinchobot/raw/main/docs/ia-para-pymes.pdf) · [Ver TinchoBot en acción](https://tinchobot.com/?utm_source=github&utm_medium=referral&utm_campaign=primera_tarea#videos) · [Ver la serie en YouTube](https://www.youtube.com/playlist?list=PLKKRnPqLs7yQ)
 
 Empezá por una tarea que hacés seguido. Copiá un bloque completo en un chat de IA autorizado o resolvelo con tu equipo en papel. Abrí el resultado al final y compará. **Todos los datos son ficticios.** Podés hacer la prueba sin una cuenta de TinchoBot. No pegues información de clientes ni archivos internos.
 

@@ -26,7 +26,7 @@ Podés empezar sin instalar TinchoBot. Usá los datos ficticios en un chat de IA
 
 ¿Tenés iPhone? [Explorá la demo de TinchoBot en la App Store](https://apps.apple.com/us/app/tinchobot/id6840972791). Usa datos ficticios y simula el recorrido sin registro. Para trabajar con datos reales necesitás una cuenta y un servidor V2 configurado.
 
-[Estimá costos orientativos para tu pyme](https://tinchobot.com/pymes#costos-pymes) · [YouTube](https://www.youtube.com/@TinchoBot-AI) · [Instagram](https://www.instagram.com/tinchobot_com/)
+[Estimá costos orientativos para tu pyme](https://tinchobot.com/pymes#costos-pymes) · [Mirá la serie completa en YouTube](https://www.youtube.com/playlist?list=PLKKRnPqLs7yQ) · [Instagram](https://www.instagram.com/tinchobot_com/)
 
 ![Equipo IA de TinchoBot V2, con datos de demostración](assets/v2-equipo-desktop.jpg)
 
