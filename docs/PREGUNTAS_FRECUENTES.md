@@ -38,10 +38,10 @@ El núcleo de inventario y vinculación existe. Los conectores físicos y el uso
 
 ## ¿Dónde están las apps?
 
-La web y el acceso móvil corresponden a una instalación del producto. iPhone tiene aprobación de Apple con lanzamiento público pendiente; Android se coordina mediante instalación directa y no se anuncia publicación en Google Play. No hay instaladores de apps en este repositorio.
+La web y el acceso móvil corresponden a una instalación del producto. [La app para iPhone](https://apps.apple.com/us/app/tinchobot/id6840972791) incluye una demo simulada sin registro. Con datos reales necesitás una cuenta y un servidor V2 configurado. Android se coordina mediante instalación directa y no se anuncia publicación en Google Play. No hay instaladores de apps en este repositorio.
 
 ## ¿Cómo comparto una necesidad o pido una demo?
 
-Para un caso sin datos privados, abrí un [issue](https://github.com/mescu74/Tinchobot/issues/new?template=caso-de-uso.md). Para coordinar una implementación, usá [la web](https://tinchobot.com) o escribí a [martin@thxu.eu](mailto:martin@thxu.eu?subject=TinchoBot%20para%20mi%20empresa).
+Para un caso sin datos privados, abrí un [issue](https://github.com/TinchoBot-AI/Tinchobot/issues/new?template=caso-de-uso.md). Para coordinar una implementación, usá [la web](https://tinchobot.com) o escribí a [martin@thxu.eu](mailto:martin@thxu.eu?subject=TinchoBot%20para%20mi%20empresa).
 
 [Volver al inicio](../README.md)

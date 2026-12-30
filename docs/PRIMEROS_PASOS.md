@@ -2,6 +2,8 @@
 
 Esta guía ayuda a preparar una implementación acompañada de TinchoBot V2. Todavía no es una guía de instalación desde GitHub: **el código y la distribución pública están en preparación**.
 
+¿Querés probar primero con datos ficticios? [Elegí un ejercicio](IA_PARA_PYMES.md), [descargá las fichas](https://github.com/TinchoBot-AI/Tinchobot/raw/main/docs/ia-para-pymes.pdf) o [mirá las tres guías breves](https://tinchobot.com/?utm_source=github&utm_medium=referral&utm_campaign=primera_tarea#videos).
+
 ## 1. Elegí un problema pequeño
 
 Buscá una tarea frecuente con un resultado fácil de comprobar: encontrar información en documentos, preparar un informe o dar seguimiento a pendientes. Elegí una persona que conozca el proceso y pueda revisar el resultado.
@@ -45,6 +47,6 @@ Abrí **Primeros pasos** en la cabecera de la consola. El recorrido guía proyec
 
 Para reuniones, revisá el consentimiento y el alcance antes de conectar. Para wearables, tené en cuenta que el inventario y la vinculación no equivalen a conectores físicos disponibles.
 
-[Conocer TinchoBot](https://tinchobot.com) · [Coordinar una demo](mailto:martin@thxu.eu?subject=TinchoBot%20para%20mi%20empresa) · [Compartir tu caso](https://github.com/mescu74/Tinchobot/issues/new?template=caso-de-uso.md)
+[Conocer TinchoBot](https://tinchobot.com) · [Coordinar una demo](mailto:martin@thxu.eu?subject=TinchoBot%20para%20mi%20empresa) · [Compartir tu caso](https://github.com/TinchoBot-AI/Tinchobot/issues/new?template=caso-de-uso.md)
 
 [Volver al inicio](../README.md)

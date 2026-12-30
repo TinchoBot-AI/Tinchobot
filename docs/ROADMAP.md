@@ -50,6 +50,6 @@ Las capacidades se comunicarán como disponibles cuando tengan su verificación 
 
 ## Participar en la prioridad
 
-Contanos en [Issues](https://github.com/mescu74/Tinchobot/issues) qué proceso querés resolver, cómo lo hacés hoy y cómo reconocerías un buen resultado. No publiques datos privados. [Guía de participación](../CONTRIBUTING.md).
+Contanos en [Issues](https://github.com/TinchoBot-AI/Tinchobot/issues) qué proceso querés resolver, cómo lo hacés hoy y cómo reconocerías un buen resultado. No publiques datos privados. [Guía de participación](../CONTRIBUTING.md).
 
 [Volver al inicio](../README.md)

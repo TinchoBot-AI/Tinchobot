@@ -1,6 +1,6 @@
 # Funcionalidades de TinchoBot V2
 
-Estado documental: 25 de diciembre de 2026. Este documento describe el producto V2; el código no está publicado en este repositorio.
+Estado documental: 30 de diciembre de 2026. Este documento describe el producto V2; el código no está publicado en este repositorio.
 
 ## Conversación, contexto y trabajo
 
@@ -60,7 +60,7 @@ La prueba técnica del permiso no ejecuta conversaciones ni herramientas. Elegir
 
 - **Modelos:** Ollama para modelos locales preparados en el servidor o API propia de OpenAI compatible con el conector. La elección depende del hardware, la tarea y la configuración.
 - **Web y web móvil:** acceso a la consola del servidor. Las capturas móviles de este repositorio son del navegador responsive.
-- **iPhone:** app aprobada por Apple; lanzamiento público pendiente. Acceso coordinado.
+- **iPhone:** [disponible en la App Store](https://apps.apple.com/us/app/tinchobot/id6840972791). La demo local simula la experiencia con datos ficticios. El trabajo real requiere una cuenta y un servidor V2 compatible.
 - **Android:** instalación directa coordinada; publicación en Google Play pendiente.
 - **Desktop/macOS:** el proyecto contempla cliente de escritorio; disponibilidad y distribución deben coordinarse. No hay instalador público en este repositorio.
 

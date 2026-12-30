@@ -8,9 +8,25 @@ Acercamos la inteligencia artificial al trabajo diario de las pymes, especialmen
 
 Con TinchoBot podés conversar, conectar información de tu empresa, preparar pedidos y seguir el trabajo desde una misma consola. Empezamos por un proceso concreto, con implementación acompañada, permisos claros y revisión humana.
 
-[Conocé el producto](https://tinchobot.com) · [Coordinar una demo](mailto:martin@thxu.eu?subject=TinchoBot%20para%20mi%20empresa) · [LinkedIn](https://www.linkedin.com/company/tinchobot/) · [Compartir un caso de uso](https://github.com/mescu74/Tinchobot/issues/new?template=caso-de-uso.md)
+[Conocé el producto](https://tinchobot.com) · [Coordinar una demo](mailto:martin@thxu.eu?subject=TinchoBot%20para%20mi%20empresa) · [LinkedIn](https://www.linkedin.com/company/tinchobot/) · [Compartir un caso de uso](https://github.com/TinchoBot-AI/Tinchobot/issues/new?template=caso-de-uso.md)
 
 > **Este repositorio contiene la presentación y documentación pública de V2. El código de la aplicación todavía no está publicado.** La apertura open source está en preparación: aún no hay distribución instalable, descarga del motor ni licencia de software anunciada. [Estado y límites](docs/ESTADO.md).
+
+## Probá una tarea de tu pyme
+
+**[Abrí los tres ejercicios](docs/IA_PARA_PYMES.md)** · [Descargá la guía en PDF](https://github.com/TinchoBot-AI/Tinchobot/raw/main/docs/ia-para-pymes.pdf) · [Mirá las demos de 52 segundos](https://tinchobot.com/?utm_source=github&utm_medium=referral&utm_campaign=primera_tarea#videos)
+
+Podés empezar sin instalar TinchoBot. Usá los datos ficticios en un chat de IA que ya tengas o resolvé el caso a mano y compará el resultado.
+
+| Si hoy necesitás… | Empezá por… |
+| --- | --- |
+| Saber qué presupuestos siguen abiertos | [Ventas](docs/IA_PARA_PYMES.md#ventas) |
+| Recuperar las tareas y fechas de una reunión | [Reuniones](docs/IA_PARA_PYMES.md#reuniones) |
+| Detectar precios que no coinciden antes de cotizar | [Compras](docs/IA_PARA_PYMES.md#compras) |
+
+¿Tenés iPhone? [Explorá la demo de TinchoBot en la App Store](https://apps.apple.com/us/app/tinchobot/id6840972791). Usa datos ficticios y simula el recorrido sin registro. Para trabajar con datos reales necesitás una cuenta y un servidor V2 configurado.
+
+[Estimá costos orientativos para tu pyme](https://tinchobot.com/pymes#costos-pymes) · [YouTube](https://www.youtube.com/@TinchoBot-AI) · [Instagram](https://www.instagram.com/tinchobot_com/)
 
 ![Equipo IA de TinchoBot V2, con datos de demostración](assets/v2-equipo-desktop.jpg)
 
@@ -77,4 +93,4 @@ La publicación del código se preparará con una licencia explícita, revisión
 - [Preguntas frecuentes](docs/PREGUNTAS_FRECUENTES.md)
 - [Cómo participar ahora](CONTRIBUTING.md)
 
-Creado por [Martín Escudero](https://github.com/mescu74). Estado documental: 25 de diciembre de 2026.
+Creado por [Martín Escudero](https://github.com/mescu74). Recursos actualizados el 30 de diciembre de 2026.

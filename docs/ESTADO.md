@@ -1,6 +1,6 @@
 # Estado de TinchoBot V2
 
-Actualizado el 25 de diciembre de 2026.
+Actualizado el 30 de diciembre de 2026.
 
 ## Qué encontrás en este repositorio
 
@@ -26,7 +26,7 @@ La comprobación técnica y la aceptación del resultado por la persona responsa
 - **Conexiones:** alcance concreto según proveedor, permisos y configuración; consultar la [matriz](FUNCIONALIDADES.md#conexiones).
 - **Reuniones:** preparación, modos de participación y resultados revisables implementados. Hay evidencia de un piloto controlado en Google Meet; las pruebas de voz, Teams/Zoom y cada cliente deben verificarse por separado. No se declara validación general de voz en producción.
 - **Dispositivos:** inventario y vinculación del núcleo implementados y verificados técnicamente. Adaptadores físicos y uso de sensores en desarrollo; la aceptación de una instalación se confirma aparte.
-- **Apps:** web y web móvil disponibles en el producto. iPhone aprobado por Apple con lanzamiento público pendiente; Android mediante instalación directa coordinada, sin publicación en Google Play anunciada. No se ofrece descarga de ninguna app desde este repositorio.
+- **Apps:** web y web móvil disponibles en el producto. [TinchoBot para iPhone](https://apps.apple.com/us/app/tinchobot/id6840972791) está disponible con una demo simulada. Para usar datos reales se requiere una cuenta y un servidor V2 configurado. Android mediante instalación directa coordinada, sin publicación en Google Play anunciada. No se ofrece descarga de ninguna app desde este repositorio.
 - **Código público:** pendiente de publicación y licencia. No hay release open source instalable.
 
 ## Lo que todavía no prometemos

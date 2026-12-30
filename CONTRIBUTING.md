@@ -9,7 +9,7 @@ Gracias por ayudar a acercar la IA a más pymes. Por ahora este repositorio cont
 - Correcciones o mejoras de claridad a esta documentación.
 - Feedback sobre primeros pasos y las pantallas públicas.
 
-Antes de abrir un issue, buscá si ya hay uno parecido. Usá la [plantilla de caso de uso](https://github.com/mescu74/Tinchobot/issues/new?template=caso-de-uso.md) o la [plantilla de documentación](https://github.com/mescu74/Tinchobot/issues/new?template=documentacion.md).
+Antes de abrir un issue, buscá si ya hay uno parecido. Usá la [plantilla de caso de uso](https://github.com/TinchoBot-AI/Tinchobot/issues/new?template=caso-de-uso.md) o la [plantilla de documentación](https://github.com/TinchoBot-AI/Tinchobot/issues/new?template=documentacion.md).
 
 ## Qué información ayuda
 
